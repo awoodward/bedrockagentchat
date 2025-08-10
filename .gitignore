@@ -10,3 +10,4 @@ credentials.json
 *.out
 # Ignore Go module files
 go.sum
+__debug_bin*
